@@ -21,7 +21,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: stats
-          options: "username=Lambenthan&custom_title=fishball%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true&disable_animations=true"
+          options: "username=Lambenthan&custom_title=fishball%27s%20GitHub%20Stats&show_icons=true&hide_rank=true&include_all_commits=true&theme=buefy&hide_border=true&disable_animations=true"
           path: cards/stats.svg
           core_version: '2.3.1'
           fail_on_error: true
