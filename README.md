@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Lambenthan/Lambenthan/main/assets/notes.svg" width="100%" alt="Chan Uni · 在审计与大模型之间，记笔记的人">
+<img src="https://raw.githubusercontent.com/Lambenthan/Lambenthan/main/assets/fishball.svg" width="100%" alt="fishball · 在审计与大模型之间，记笔记的人">
 
 我关注**审计、因果推断和 AI 辅助研究**。做这些工具，是为了让读者能查到论文里一个变量的定义，也能核对财报里一处异常的原始证据。
 

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 238" width="1080" height="238" role="img" aria-labelledby="title">
-<title id="title">Chan Uni · 在审计与大模型之间，记笔记的人</title>
+<title id="title">fishball · 在审计与大模型之间，记笔记的人</title>
 <rect width="1080" height="238" rx="14" fill="#f7f4eb"/>
 <g fill="#233f58">
   <text x="49" y="55" font-family="monospace" font-size="15" letter-spacing="3">RESEARCH NOTES</text>
-  <text x="44" y="146" font-family="Georgia,serif" font-size="88" letter-spacing="-4">Chan Uni</text>
+  <text x="44" y="146" font-family="Georgia,serif" font-size="88" letter-spacing="-2">fishball</text>
 </g>
 <circle cx="236" cy="49" r="4" fill="#c85c37"/>
 <g transform="translate(31 161) scale(1.18)">
