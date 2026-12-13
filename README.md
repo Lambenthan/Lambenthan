@@ -12,13 +12,13 @@
 
 ### 更多工具　<sub>Selected projects</sub>
 
-| 研究任务 | 可以从这里开始 |
+| 任务 | 工具与用途 |
 | :--- | :--- |
-| 论文写作 | [**Academic Agents**](https://github.com/Lambenthan/academic-agents) · 让不同智能体分别检查论证、解读实验、模拟同行评审。 |
-| 交稿核查 | [**Paper Discipline**](https://github.com/Lambenthan/paper-discipline-skills) · 检查改稿时有没有换掉术语、漏掉引用或改错数字。 |
-| 财报分析 | [**ForenSight 证镜**](https://github.com/Lambenthan/ForenSight) · 从财报提取证据，生成工作底稿和舞弊风险研判报告。 |
-| 质性访谈 | [**Interview Guide**](https://github.com/Lambenthan/interview-guide-design) · 把研究问题拆成访谈题，逐题检查措辞会不会诱导受访者。 |
-| 混合方法 | [**Mixed Methods**](https://github.com/Lambenthan/mixed-methods-instrument-design) · 用同一套研究问题设计问卷和访谈，提前想好两类证据如何互证。 |
+| 写作 | [**Academic Agents**](https://github.com/Lambenthan/academic-agents) · 检查论证、解读实验结果，模拟同行评审。 |
+| 核查 | [**Paper Discipline**](https://github.com/Lambenthan/paper-discipline-skills) · 交稿前核对术语、引用和数字。 |
+| 审计 | [**ForenSight 证镜**](https://github.com/Lambenthan/ForenSight) · 从财报提取证据，生成底稿和舞弊风险报告。 |
+| 访谈 | [**Interview Guide**](https://github.com/Lambenthan/interview-guide-design) · 设计访谈提纲，逐题检查诱导性措辞。 |
+| 设计 | [**Mixed Methods**](https://github.com/Lambenthan/mixed-methods-instrument-design) · 围绕同一组研究问题设计问卷与访谈。 |
 
 <details>
 <summary>Research interests · English</summary>
