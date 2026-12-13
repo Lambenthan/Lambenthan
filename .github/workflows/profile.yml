@@ -58,6 +58,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          # hide_rank removes the circle but leaves the rank in the SVG title.
+          sed -E -i '/<title /s|, Rank: [^<]+</title>|</title>|' cards/stats.svg
           git add -- cards/{stats,languages,empiricalwiki,academic-agents}.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
