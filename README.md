@@ -1,82 +1,30 @@
-<div align="center">
+<img src="https://raw.githubusercontent.com/Lambenthan/Lambenthan/main/assets/notes.svg" width="100%" alt="Chan Uni · 在审计与大模型之间，记笔记的人">
 
-<sub>────────────  ✦  ────────────</sub>
+我关注**审计、因果推断和 AI 辅助研究**。做这些工具，是为了让读者能查到论文里一个变量的定义，也能核对财报里一处异常的原始证据。
 
-<a href="https://github.com/Lambenthan">
-  <img src="https://readme-typing-svg.demolab.com/?font=Tinos&weight=700&size=52&duration=2400&pause=4000&color=2C4768&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=88&lines=Chan+Uni" alt="Chan Uni" />
-</a>
+[数字花园 ↗](https://chanw.vercel.app/)　·　[Claude Code 实证研究入门 ↗](https://lambenthan.github.io/claude-code-for-researchers/)　·　[Fishes 社科研究工作台 ↗](https://github.com/Lambenthan/fishes)
 
-<sub>────────────  ✦  ────────────</sub>
+### [EmpiricalWiki](https://github.com/Lambenthan/empiricalwiki)　<sub>经管实证研究知识库</sub>
 
-</div>
+不同论文都在谈「耐心资本」，它们用的是同一套指标吗？
 
-<br />
+我把 23 篇文献整理成了一个[示例库](https://github.com/Lambenthan/empiricalwiki/tree/demo/wiki/papers)。从[耐心资本的 8 种测量方法](https://github.com/Lambenthan/empiricalwiki/blob/demo/wiki/variables/patient-capital.md)开始，可以对照各篇论文的变量定义，再看研究者如何检验[管理者短视这一机制](https://github.com/Lambenthan/empiricalwiki/blob/demo/wiki/mechanisms/managerial-myopia-mediation.md)。
 
-_Graduate researcher at the seam of_ &nbsp;**Audit**&nbsp; / &nbsp;**Large Language Models**&nbsp; / &nbsp;**Causal Inference**_
+### 更多工具　<sub>Selected projects</sub>
 
----
+| 研究任务 | 可以从这里开始 |
+| :--- | :--- |
+| 论文写作 | [**Academic Agents**](https://github.com/Lambenthan/academic-agents) · 让不同智能体分别检查论证、解读实验、模拟同行评审。 |
+| 交稿核查 | [**Paper Discipline**](https://github.com/Lambenthan/paper-discipline-skills) · 检查改稿时有没有换掉术语、漏掉引用或改错数字。 |
+| 财报分析 | [**ForenSight 证镜**](https://github.com/Lambenthan/ForenSight) · 从财报提取证据，生成工作底稿和舞弊风险研判报告。 |
+| 质性访谈 | [**Interview Guide**](https://github.com/Lambenthan/interview-guide-design) · 把研究问题拆成访谈题，逐题检查措辞会不会诱导受访者。 |
+| 混合方法 | [**Mixed Methods**](https://github.com/Lambenthan/mixed-methods-instrument-design) · 用同一套研究问题设计问卷和访谈，提前想好两类证据如何互证。 |
 
-## About
+<details>
+<summary>Research interests · English</summary>
 
-A graduate researcher at the intersection of audit, finance and large language models. Empirical research has been the through-line throughout my studies — what changes is the instrument.
+I build tools for empirical research in finance and auditing. I’m interested in how researchers define variables, how auditors weigh conflicting evidence, and how both can check what an AI assistant has done.
 
-- **Undergraduate years** — Several years of empirical work begun midway through, in corporate finance, with attention to derivatives and acquisition activity.
+[EmpiricalWiki](https://github.com/Lambenthan/empiricalwiki) connects papers to measures, identification strategies and Stata scripts. [ForenSight](https://github.com/Lambenthan/ForenSight) explores how multiple agents can review a financial report and document the evidence behind a risk assessment.
 
-- **Master's years** — Began in fraud-related empirical research; pivoted along with the LLM wave to studying how large models actually behave inside audit practice. Causal inference, a direction long emphasised in my training, runs alongside both threads and remains a continuing self-study.
-
-- **In recent years** — Worked through the LLM stack as it appeared, from classical machine learning and deep learning to prompt engineering, parameter-efficient fine-tuning and retrieval-augmented generation, anchored throughout in real audit and finance scenarios rather than benchmarks, in both engineering and research modes.
-
-- **On causal inference** — Today it mostly lives inside paper narratives, a way of telling a clean story. I am interested in carrying it past the journal page into the actual decisions an audit team or a firm has to make.
-
-- **On Claude Code** — A standing research interest in how coding agents are reshaping empirical workflows, especially in regulated and domain-specific settings.
-
-- **After graduation** — Half research, half on-site, staying in audit, finance and management while sharing what I see at the intersection of LLMs, causal inference and industry practice. If you are scoping a thesis in this area, these field notes may hand you a thread to pull.
-
----
-
-## Selected Repositories
-
-- [**academic-agents**](https://github.com/Lambenthan/academic-agents) — A Claude Code skill suite for the day-to-day of academic work: research lookup, evidence binding, structured drafting, and verification before handoff. **56+ GitHub stars**.
-- [**paper-discipline-skills**](https://github.com/Lambenthan/paper-discipline-skills) — Eleven discipline skills for Chinese scholarly writing: terminology protection, citation auditing, batch-edit safety rails, pre-handoff verification.
-- [**ForenSight**](https://github.com/Lambenthan/ForenSight) — A multi-agent evidentiary-reasoning prototype for fraud review: coordinated retrieval, anomaly screening, and narrative drafting under regulatory constraints.
-- [**awesome-ai-research-writing**](https://github.com/Lambenthan/awesome-ai-research-writing) — A curated reading list on using LLMs for scholarly writing, without the polish-and-publish trap.
-- [**empirical-research-pipeline**](https://github.com/Lambenthan/empirical-research-pipeline) — A modular Claude Code skill chain covering the full empirical workflow, from data intake to final results.
-
----
-
-## Research Programme
-
-- **Sequential Policy Learning under Regulatory Constraints** &nbsp;·&nbsp; A reinforcement-learning-inspired formulation that frames regulated review as a sequential decision process, with reward shaping derived from compliance standards and from adversarial behaviour on the reviewed side.
-
-- **Multi-Agent Reasoning under Compliance Constraints** &nbsp;·&nbsp; Specialised LLM agents coordinated for retrieval, anomaly screening, review and report drafting, built atop parameter-efficient fine-tuning and structured tool use.
-
-- **Domain-Adaptive Foundation Models for Regulatory Corpora** &nbsp;·&nbsp; Continued pre-training and instruction tuning of open foundation models on regulatory and accounting text, with attention to evaluation under low-resource conditions.
-
-- **Causal Inference × Large Language Models** &nbsp;·&nbsp; Two threads: surfacing candidate causal hypotheses from unstructured corporate disclosures with LLMs; and using DAG-based causal frameworks to constrain and audit LLM-driven decisions in audit and management contexts.
-
-- **Statement-Level Anomaly Detection** &nbsp;·&nbsp; Multi-modal signal integration across textual disclosures, accounting ratios and disclosure-network features, under a unified scoring framework for early-warning analytics.
-
-- **Empirical Notebooks (Legacy)** &nbsp;·&nbsp; Earlier undergraduate work in empirical corporate finance. Surviving routines, interpolation utilities for Chinese R&D statistics, and LaTeX templates remain in active use.
-
----
-
-## Methods
-
-- **Parameter-Efficient Fine-Tuning** — LoRA, QLoRA, adapter tuning, prefix tuning.
-- **Domain Adaptation** — Continued pre-training and instruction tuning on regulatory and accounting corpora.
-- **Retrieval-Augmented Generation** — Hybrid sparse–dense retrieval, document re-ranking, and citation-grounded generation.
-- **Multi-Agent Orchestration** — Specialised role decomposition with structured tool use and intermediate verification.
-- **Causal Identification** — Difference-in-differences, instrumental variables, propensity-score matching, regression discontinuity, DAG-based identification.
-- **Panel-Data Econometrics** — Fixed-effect estimation, dynamic panel methods, and staggered-adoption designs.
-
----
-
-## Tooling
-
-- **Languages** — Python · R · SQL · Stata · LaTeX · Bash
-- **Foundation Models** — PyTorch · Hugging Face Transformers · TRL · PEFT · DeepSpeed · vLLM · Unsloth
-- **Agentic Systems** — LangChain · LlamaIndex · LangGraph · Model Context Protocol (MCP) · FAISS · Chroma
-- **Causal & Empirical** — DoWhy · EconML · statsmodels · linearmodels · CausalImpact
-- **Experimentation** — Weights & Biases · MLflow · lm-eval-harness
-- **Workflow** — Claude Code · Anthropic API · Dify · Git · Overleaf
-- **Domain** — Audit · Corporate Disclosures · M&A · Financial Derivatives
+</details>
