@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">fishball&#39;s GitHub Stats, Rank: B-</title>
+        <title id="titleId">fishball&#39;s GitHub Stats</title>
         <desc id="descId">Total Stars Earned: 243, Total Commits  : 209, Total PRs: 3, Total Issues: 1, Contributed to (last year): 4</desc>
         <style>
           .header {
