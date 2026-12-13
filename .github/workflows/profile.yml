@@ -11,26 +11,57 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 8
     steps:
-      - name: Count stars and forks on original public repositories
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: GitHub stats
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: stats
+          options: "username=Lambenthan&custom_title=fishball%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true&disable_animations=true"
+          path: cards/stats.svg
+          core_version: '2.3.1'
+          fail_on_error: true
+
+      - name: Languages
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          card: top-langs
+          options: "username=Lambenthan&layout=compact&langs_count=6&theme=buefy&hide_border=true&disable_animations=true"
+          path: cards/languages.svg
+          core_version: '2.3.1'
+          fail_on_error: true
+
+      - name: EmpiricalWiki
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          card: pin
+          options: "username=Lambenthan&repo=empiricalwiki&theme=buefy&disable_animations=true"
+          path: cards/empiricalwiki.svg
+          core_version: '2.3.1'
+          fail_on_error: true
+
+      - name: Academic Agents
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          card: pin
+          options: "username=Lambenthan&repo=academic-agents&theme=buefy&disable_animations=true"
+          path: cards/academic-agents.svg
+          core_version: '2.3.1'
+          fail_on_error: true
+
+      - name: Publish changed cards
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api --paginate "users/$GITHUB_REPOSITORY_OWNER/repos?type=owner&per_page=100" |
-            jq -esr 'add | map(select(.fork == false and .private == false)) |
-              select(length > 0) | [(map(.stargazers_count) | add), (map(.forks_count) | add)] | @tsv' > totals
-          read -r stars forks < totals
-          echo "Public repositories (excluding forks): $stars stars, $forks forks"
-
-          path="repos/$GITHUB_REPOSITORY/contents/README.md"
-          gh api "$path" > file.json
-          jq -r .content file.json | base64 --decode > original.md
-          grep -Eq '^### <samp>★ [0-9]+ stars .* [0-9]+ forks</samp>$' original.md
-          sed -E "/^### <samp>★ /{s/[0-9]+ stars/$stars stars/;s/[0-9]+ forks/$forks forks/;}" original.md > README.md
-          if ! cmp -s original.md README.md; then
-            gh api -X PUT "$path" -f sha="$(jq -r .sha file.json)" \
-              -f message="Refresh public repository stats" \
-              -f content="$(base64 -w0 README.md)" --silent
-          fi
+          git add -- cards/{stats,languages,empiricalwiki,academic-agents}.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile cards"
+          gh auth setup-git
+          git push origin HEAD
